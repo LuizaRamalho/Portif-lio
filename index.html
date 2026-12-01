@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luiza Souza Ramalho — Portfólio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAF7F5',
+            champagne: '#F3E5E2',
+            gold: '#C89D66',
+            plum: '#2B1E23',
+            berry: '#6D3B47',
+          },
+          boxShadow: {
+            editorial: '0 20px 50px -15px rgba(43, 30, 35, 0.08)',
+            portrait: '0 25px 60px -15px rgba(109, 59, 71, 0.22)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #FAF7F5;
+      color: #2B1E23;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(200, 157, 102, 0.24);
+    }
+    .champagne-glow {
+      background: radial-gradient(circle at 80% 12%, rgba(243, 229, 226, 0.85) 0%, rgba(250, 247, 245, 0) 48%),
+                  radial-gradient(circle at 12% 45%, rgba(200, 157, 102, 0.11) 0%, rgba(250, 247, 245, 0) 45%);
+    }
+  </style>
+</head>
+<body class="bg-cream text-plum antialiased selection:bg-champagne selection:text-plum champagne-glow">
+
+  <!-- Navegação Superior Fixa e Minimalista -->
+  <header class="sticky top-0 z-40 bg-cream/85 backdrop-blur-md border-b border-gold/20">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="#topo" class="group flex items-center gap-3">
+        <span class="w-9 h-9 rounded-full bg-plum text-cream font-editorial italic text-lg font-semibold flex items-center justify-center border border-gold/50 shadow-sm group-hover:bg-berry transition-colors">
+          LSR
+        </span>
+        <span class="hidden sm:inline-block text-sm font-semibold tracking-wide text-plum">
+          Luiza Souza Ramalho
+        </span>
+      </a>
+
+      <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-7 text-sm font-medium text-plum/75">
+        <a href="#sobre" class="hover:text-berry transition-colors">Sobre</a>
+        <a href="#projetos" class="hover:text-berry transition-colors">Projetos</a>
+        <a href="#competencias" class="hover:text-berry transition-colors">Competências</a>
+        <a href="#experiencia" class="hover:text-berry transition-colors">Experiência</a>
+        <a href="#formacao" class="hover:text-berry transition-colors">Formação</a>
+        <a href="#contato" class="hover:text-berry transition-colors">Contato</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a
+          href="#contato"
+          class="inline-flex items-center justify-center rounded-full bg-plum px-4 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-medium text-cream shadow-sm hover:bg-berry transition-all duration-300"
+        >
+          Fale comigo
+        </a>
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          class="md:hidden inline-flex items-center justify-center rounded-full border border-gold/30 bg-white/80 p-2.5 text-plum hover:bg-champagne/60 transition-colors"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-gold/20 bg-cream/95 backdrop-blur-md px-5 py-4 space-y-1.5 text-sm font-medium text-plum/85">
+      <a href="#sobre" class="block rounded-xl px-3.5 py-2.5 hover:bg-champagne/60 hover:text-berry">Sobre</a>
+      <a href="#projetos" class="block rounded-xl px-3.5 py-2.5 hover:bg-champagne/60 hover:text-berry">Projetos</a>
+      <a href="#competencias" class="block rounded-xl px-3.5 py-2.5 hover:bg-champagne/60 hover:text-berry">Competências</a>
+      <a href="#experiencia" class="block rounded-xl px-3.5 py-2.5 hover:bg-champagne/60 hover:text-berry">Experiência</a>
+      <a href="#formacao" class="block rounded-xl px-3.5 py-2.5 hover:bg-champagne/60 hover:text-berry">Formação</a>
+      <a href="#contato" class="block rounded-xl px-3.5 py-2.5 hover:bg-champagne/60 hover:text-berry">Contato</a>
+    </div>
+  </header>
+
+  <main id="topo" class="max-w-6xl mx-auto px-5 sm:px-8 py-10 sm:py-16 space-y-20 sm:space-y-24">
+
+    <!-- Hero Section Editorial -->
+    <section id="sobre" class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <!-- Coluna de Texto -->
+      <div class="lg:col-span-7 space-y-6 order-2 lg:order-1">
+        <div class="inline-flex flex-wrap items-center gap-2 rounded-full bg-champagne/80 border border-gold/30 px-4 py-1.5 text-xs font-semibold tracking-wide text-berry">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+          <span>Suporte Técnico · Auxiliar de TI · Sistemas &amp; Projetos · Inglês Avançado</span>
+        </div>
+
+        <div class="space-y-2">
+          <p class="font-editorial italic text-xl sm:text-2xl text-berry">
+            Tecnologia, organização e comunicação global
+          </p>
+          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-plum leading-[1.08]">
+            Luiza Souza Ramalho
+          </h1>
+        </div>
+
+        <p class="text-sm sm:text-base leading-relaxed text-plum/80 max-w-2xl">
+          Profissional em início de carreira em tecnologia, com Ensino Técnico em Análise e Desenvolvimento de Sistemas e formação pelo Instituto PROA e Senac. Conhecimentos introdutórios em desenvolvimento web (HTML, CSS, JavaScript, Bootstrap e React), Java, Node.js e MySQL, além de fundamentos de hardware e prototipação no Figma. Experiência com Trello e metodologias ágeis como Scrum Master no Projeto Leva Nós. Na experiência administrativa, atendi demandas de diferentes áreas e organizei informações no SharePoint e Excel. Inglês avançado, desenvolvido em imersão no Canadá.
+        </p>
+
+        <!-- Ações e Redes -->
+        <div class="pt-2 flex flex-wrap items-center gap-3">
+          <a
+            href="https://linkedin.com/in/luiza-souza-ramalho"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full bg-plum px-5 py-3 text-xs sm:text-sm font-medium text-cream shadow-sm hover:bg-berry transition-all"
+          >
+            <span>LinkedIn</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="https://github.com/LuizaRamalho"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full bg-white/90 border border-gold/35 px-5 py-3 text-xs sm:text-sm font-medium text-plum hover:bg-champagne/60 transition-all"
+          >
+            <span>GitHub</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="mailto:luiza.szramalho@gmail.com"
+            class="inline-flex items-center gap-2 rounded-full bg-white/90 border border-gold/35 px-5 py-3 text-xs sm:text-sm font-medium text-plum hover:bg-champagne/60 transition-all"
+          >
+            <span>E-mail</span>
+          </a>
+
+          <a
+            href="tel:+5511942707471"
+            class="inline-flex items-center gap-2 rounded-full bg-white/90 border border-gold/35 px-5 py-3 text-xs sm:text-sm font-medium text-plum hover:bg-champagne/60 transition-all"
+          >
+            <span>(11) 94270-7471</span>
+          </a>
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-plum/60">
+          <span>São Paulo, SP</span>
+          <span>·</span>
+          <span>luiza.szramalho@gmail.com</span>
+        </div>
+      </div>
+
+      <!-- Coluna Visual com Retrato Editorial -->
+      <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center">
+        <div class="relative w-full max-w-[360px] sm:max-w-[390px]">
+          <!-- Moldura decorativa deslocada -->
+          <div aria-hidden="true" class="absolute -inset-3 rounded-[2.25rem] border border-gold/40 bg-gradient-to-tr from-champagne/70 via-transparent to-gold/15 -rotate-2"></div>
+
+          <!-- Container da Foto -->
+          <div class="relative rounded-[2rem] overflow-hidden border-2 border-white shadow-portrait bg-champagne aspect-[4/5]">
+            <img
+              src="img/Img Luiza.jpg"
+              alt="Retrato profissional de Luiza Souza Ramalho"
+              class="w-full h-full object-cover object-top"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x750/F3E5E2/2B1E23?text=Luiza+Souza+Ramalho';"
+            />
+            <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-plum/25 via-transparent to-transparent"></div>
+          </div>
+
+          <!-- Selos Flutuantes Discretos -->
+          <div class="glass-card rounded-2xl px-4 py-3 shadow-editorial absolute -bottom-4 -left-3 sm:-left-5 max-w-[230px]">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-berry">Inglês Avançado</p>
+            <p class="text-xs font-medium text-plum mt-0.5">Imersão linguística no Canadá · 2026</p>
+          </div>
+
+          <div class="glass-card rounded-full px-4 py-2 shadow-editorial absolute top-4 -right-2 sm:-right-4">
+            <p class="text-xs font-semibold text-plum flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-gold"></span>
+              Scrum Master &amp; Tech
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Projetos -->
+    <section id="projetos" class="space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-gold/20 pb-5">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-berry">Portfólio Selecionado</p>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-plum mt-1">Projetos</h2>
+        </div>
+
+        <!-- Filtro Interativo -->
+        <div role="tablist" aria-label="Filtrar projetos" class="flex flex-wrap gap-2">
+          <button
+            type="button"
+            data-filter="todos"
+            class="project-filter-btn rounded-full bg-plum text-cream px-4 py-2 text-xs font-medium transition-all shadow-sm"
+          >
+            Todos
+          </button>
+          <button
+            type="button"
+            data-filter="web"
+            class="project-filter-btn rounded-full bg-white/80 text-plum border border-gold/30 hover:bg-champagne/60 px-4 py-2 text-xs font-medium transition-all"
+          >
+            Desenvolvimento Web
+          </button>
+          <button
+            type="button"
+            data-filter="agil"
+            class="project-filter-btn rounded-full bg-white/80 text-plum border border-gold/30 hover:bg-champagne/60 px-4 py-2 text-xs font-medium transition-all"
+          >
+            Gestão &amp; Ágil
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        <!-- Projeto Leva Nós -->
+        <article
+          data-categories="web agil"
+          class="project-card glass-card rounded-3xl p-7 sm:p-8 shadow-editorial hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+        >
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="rounded-full bg-champagne px-3.5 py-1 text-xs font-semibold text-berry">
+                Instituto PROA | 2024
+              </span>
+              <span class="text-xs font-medium text-plum/60">Scrum Master &amp; Front-end</span>
+            </div>
+
+            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-plum">
+              Leva Nós
+            </h3>
+
+            <p class="text-sm leading-relaxed text-plum/80">
+              Plataforma interativa de orientação para jovens de baixa renda interessados em fazer intercâmbio. Atuação como Scrum Master, organizando as atividades da equipe e acompanhando tarefas no Trello, e contribuição no desenvolvimento front-end.
+            </p>
+          </div>
+
+          <div class="mt-7 pt-5 border-t border-gold/15 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="rounded-full bg-cream border border-gold/25 px-3 py-1 text-xs font-medium text-plum/80">Scrum</span>
+              <span class="rounded-full bg-cream border border-gold/25 px-3 py-1 text-xs font-medium text-plum/80">Trello</span>
+              <span class="rounded-full bg-cream border border-gold/25 px-3 py-1 text-xs font-medium text-plum/80">Front-end</span>
+            </div>
+
+            <a
+              href="https://github.com/LuizaRamalho"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-semibold text-berry hover:text-plum transition-colors"
+            >
+              Explorar código ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Projeto NexusManager -->
+        <article
+          data-categories="web"
+          class="project-card glass-card rounded-3xl p-7 sm:p-8 shadow-editorial hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+        >
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="rounded-full bg-champagne px-3.5 py-1 text-xs font-semibold text-berry">
+                TCC Ensino Médio Técnico | 2024
+              </span>
+              <span class="text-xs font-medium text-plum/60">Aplicação Web</span>
+            </div>
+
+            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-plum">
+              NexusManager
+            </h3>
+
+            <p class="text-sm leading-relaxed text-plum/80">
+              Projeto de Conclusão de Curso (TCC) do Ensino Médio Técnico 2024: site com proposta de organizador financeiro para auxiliar no controle das finanças pessoais.
+            </p>
+          </div>
+
+          <div class="mt-7 pt-5 border-t border-gold/15 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="rounded-full bg-cream border border-gold/25 px-3 py-1 text-xs font-medium text-plum/80">Desenvolvimento Web</span>
+              <span class="rounded-full bg-cream border border-gold/25 px-3 py-1 text-xs font-medium text-plum/80">Finanças Pessoais</span>
+              <span class="rounded-full bg-cream border border-gold/25 px-3 py-1 text-xs font-medium text-plum/80">TCC</span>
+            </div>
+
+            <a
+              href="https://github.com/LuizaRamalho"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-semibold text-berry hover:text-plum transition-colors"
+            >
+              Explorar código ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Competências Técnicas & Gestão -->
+    <section id="competencias" class="space-y-8">
+      <div class="border-b border-gold/20 pb-5">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-berry">Stack &amp; Operações</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-plum mt-1">Competências Técnicas &amp; Gestão</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Desenvolvimento Web -->
+        <div class="glass-card rounded-3xl p-6 sm:p-7 shadow-editorial space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs font-bold uppercase tracking-[0.14em] text-berry">Desenvolvimento Web (noções)</h3>
+            <span class="text-xs text-gold font-editorial italic text-base">01</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">HTML</span>
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">CSS</span>
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">JavaScript</span>
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Bootstrap</span>
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">React</span>
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Node.js</span>
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Java</span>
+          </div>
+        </div>
+
+        <!-- Banco de Dados & Ferramentas -->
+        <div class="glass-card rounded-3xl p-6 sm:p-7 shadow-editorial space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs font-bold uppercase tracking-[0.14em] text-berry">Banco de Dados &amp; Ferramentas</h3>
+            <span class="text-xs text-gold font-editorial italic text-base">02</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded-full bg-white border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">MySQL</span>
+            <span class="rounded-full bg-white border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">GitHub</span>
+            <span class="rounded-full bg-white border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Visual Studio</span>
+            <span class="rounded-full bg-white border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Figma</span>
+            <span class="rounded-full bg-white border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Trello</span>
+          </div>
+        </div>
+
+        <!-- Fundamentos de TI & Operações -->
+        <div class="glass-card rounded-3xl p-6 sm:p-7 shadow-editorial space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs font-bold uppercase tracking-[0.14em] text-berry">Fundamentos de TI &amp; Operações</h3>
+            <span class="text-xs text-gold font-editorial italic text-base">03</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded-full bg-white border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Hardware e componentes de computadores</span>
+            <span class="rounded-full bg-white border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Informática</span>
+            <span class="rounded-full bg-white border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Excel e Pacote Office</span>
+            <span class="rounded-full bg-white border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">SharePoint</span>
+          </div>
+        </div>
+
+        <!-- Gestão & Suporte -->
+        <div class="glass-card rounded-3xl p-6 sm:p-7 shadow-editorial space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs font-bold uppercase tracking-[0.14em] text-berry">Gestão &amp; Suporte</h3>
+            <span class="text-xs text-gold font-editorial italic text-base">04</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Metodologias ágeis (Scrum)</span>
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Atendimento ao usuário</span>
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Acompanhamento e priorização de demandas</span>
+            <span class="rounded-full bg-champagne/75 border border-gold/25 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-plum">Documentação e organização de processos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiência Profissional -->
+    <section id="experiencia" class="space-y-8">
+      <div class="border-b border-gold/20 pb-5">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-berry">Trajetória Corporativa</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-plum mt-1">Experiência Profissional</h2>
+      </div>
+
+      <div class="glass-card rounded-3xl p-7 sm:p-9 shadow-editorial">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-gold/15">
+          <div>
+            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-plum">
+              Novata Engenharia — Auxiliar Administrativo
+            </h3>
+          </div>
+          <span class="inline-flex w-fit items-center rounded-full bg-plum px-4 py-1.5 text-xs font-semibold text-cream">
+            2025
+          </span>
+        </div>
+
+        <ul class="mt-6 space-y-3 text-sm sm:text-base text-plum/80 list-disc pl-5 marker:text-gold">
+          <li>Atendimento de demandas e solicitações de colaboradores de diferentes áreas, com priorização e acompanhamento até a conclusão</li>
+          <li>Organização e gestão de documentos e informações no SharePoint e Excel, garantindo fácil acesso</li>
+          <li>Digitalização, conferência e arquivamento eletrônico de documentos</li>
+          <li>Suporte às rotinas administrativas e à comunicação interna</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Formação & Idiomas (Duas Colunas) -->
+    <section id="formacao" class="space-y-8">
+      <div class="border-b border-gold/20 pb-5">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-berry">Base Acadêmica &amp; Global</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-plum mt-1">Formação &amp; Idiomas</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+        <!-- Coluna 1: Formação Acadêmica e Técnica -->
+        <div class="glass-card rounded-3xl p-7 sm:p-8 shadow-editorial space-y-6">
+          <h3 class="text-xs font-bold uppercase tracking-[0.16em] text-berry pb-3 border-b border-gold/15">
+            Formação Superior &amp; Técnica
+          </h3>
+
+          <div class="space-y-1.5">
+            <p class="text-sm sm:text-base font-bold text-plum">
+              Tecnólogo em Análise e Desenvolvimento de Sistemas — Faculdade das Américas (FAM) | 2025–2026
+            </p>
+            <p class="text-xs sm:text-sm font-medium text-berry">
+              2 semestres concluídos
+            </p>
+          </div>
+
+          <div class="space-y-1.5 pt-4 border-t border-gold/15">
+            <p class="text-sm sm:text-base font-bold text-plum">
+              Desenvolvimento de Sistemas (Desenvolvimento Web Java) — Instituto PROA | Senac São Paulo | 2024
+            </p>
+            <p class="text-xs sm:text-sm leading-relaxed text-plum/75">
+              Introdução à programação e ao desenvolvimento de aplicações com HTML, CSS, JavaScript, Bootstrap, React, Node.js, MySQL e Figma, com organização de atividades no Trello e metodologias ágeis.
+            </p>
+          </div>
+
+          <div class="space-y-1.5 pt-4 border-t border-gold/15">
+            <p class="text-sm sm:text-base font-bold text-plum">
+              Ensino Médio Técnico em Análise e Desenvolvimento de Sistemas — E.E. Prof. Eliza Rachel | 2022–2024
+            </p>
+            <p class="text-xs sm:text-sm leading-relaxed text-plum/75">
+              Desenvolvimento web (HTML, CSS e JavaScript), fundamentos de hardware e componentes de computadores, informática e ferramentas digitais, introdução ao Adobe Photoshop.
+            </p>
+          </div>
+        </div>
+
+        <!-- Coluna 2: Formação Complementar e Idiomas -->
+        <div class="space-y-6 flex flex-col justify-between">
+          <div class="glass-card rounded-3xl p-7 sm:p-8 shadow-editorial space-y-5">
+            <h3 class="text-xs font-bold uppercase tracking-[0.16em] text-berry pb-3 border-b border-gold/15">
+              Formação Complementar
+            </h3>
+
+            <div class="space-y-1">
+              <p class="text-sm sm:text-base font-bold text-plum">
+                Tecnologia da Informação — Programa Educacional Qualifica | 2024–2025
+              </p>
+              <p class="text-xs sm:text-sm text-plum/75">
+                Informática, pacote Office e Excel, ferramentas de produtividade
+              </p>
+            </div>
+
+            <div class="space-y-1 pt-4 border-t border-gold/15">
+              <p class="text-sm sm:text-base font-bold text-plum">
+                Administração — Programa Educacional Qualifica | 2023–2024
+              </p>
+              <p class="text-xs sm:text-sm text-plum/75">
+                Processos administrativos e ferramentas de gestão
+              </p>
+            </div>
+          </div>
+
+          <!-- Destaque Idiomas -->
+          <div class="rounded-3xl bg-gradient-to-br from-plum to-berry p-7 sm:p-8 text-cream shadow-editorial space-y-3">
+            <div class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1 text-xs font-semibold text-champagne">
+              <span>Idiomas</span>
+              <span>·</span>
+              <span>2026</span>
+            </div>
+            <h3 class="font-editorial text-2xl sm:text-3xl font-bold">
+              Inglês — Avançado
+            </h3>
+            <p class="text-xs sm:text-sm leading-relaxed text-champagne/90">
+              Imersão linguística e cultural no Canadá (2026), com vivência prática e comunicação segura em ambientes internacionais.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Contato / Rodapé Editorial -->
+    <section id="contato" class="glass-card rounded-3xl p-8 sm:p-12 shadow-editorial text-center space-y-6">
+      <div class="space-y-2 max-w-2xl mx-auto">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-berry">Vamos conversar?</p>
+        <h2 class="font-editorial text-3xl sm:text-5xl font-bold text-plum">
+          Pronta para somar ao seu time
+        </h2>
+        <p class="text-sm sm:text-base text-plum/75">
+          Aberta a oportunidades em Suporte Técnico, Auxiliar de TI, Sistemas, Projetos e operações bilíngues.
+        </p>
+      </div>
+
+      <!-- Botões de Ação e Cópia de E-mail -->
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+        <a
+          href="mailto:luiza.szramalho@gmail.com"
+          class="inline-flex items-center justify-center rounded-full bg-plum px-6 py-3 text-xs sm:text-sm font-medium text-cream shadow-sm hover:bg-berry transition-all"
+        >
+          luiza.szramalho@gmail.com
+        </a>
+
+        <button
+          id="copy-email-btn"
+          type="button"
+          class="inline-flex items-center gap-2 rounded-full bg-champagne/90 border border-gold/35 px-5 py-3 text-xs sm:text-sm font-semibold text-plum hover:bg-champagne transition-all"
+        >
+          <span id="copy-email-label">Copiar e-mail</span>
+        </button>
+
+        <a
+          href="tel:+5511942707471"
+          class="inline-flex items-center justify-center rounded-full bg-white border border-gold/35 px-5 py-3 text-xs sm:text-sm font-medium text-plum hover:bg-champagne/50 transition-all"
+        >
+          (11) 94270-7471
+        </a>
+      </div>
+
+      <!-- Links de Contato -->
+      <div class="pt-6 border-t border-gold/15 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs sm:text-sm text-plum/70">
+        <span>São Paulo, SP</span>
+        <span aria-hidden="true">·</span>
+        <a href="tel:+5511942707471" class="hover:text-berry transition-colors">(11) 94270-7471</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:luiza.szramalho@gmail.com" class="hover:text-berry transition-colors">luiza.szramalho@gmail.com</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://linkedin.com/in/luiza-souza-ramalho" target="_blank" rel="noopener noreferrer" class="font-medium text-plum hover:text-berry transition-colors">
+          linkedin.com/in/luiza-souza-ramalho
+        </a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/LuizaRamalho" target="_blank" rel="noopener noreferrer" class="font-medium text-plum hover:text-berry transition-colors">
+          github.com/LuizaRamalho
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-8 px-5 sm:px-8 text-center text-xs text-plum/55">
+    <p>© 2026 Luiza Souza Ramalho · Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    try {
+      // Menu responsivo em dispositivos móveis
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+          mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+
+      // Filtro interativo de projetos
+      const filterButtons = document.querySelectorAll('.project-filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const selectedFilter = btn.getAttribute('data-filter');
+
+          filterButtons.forEach((otherBtn) => {
+            const isActive = otherBtn === btn;
+            otherBtn.classList.toggle('bg-plum', isActive);
+            otherBtn.classList.toggle('text-cream', isActive);
+            otherBtn.classList.toggle('shadow-sm', isActive);
+            otherBtn.classList.toggle('bg-white/80', !isActive);
+            otherBtn.classList.toggle('text-plum', !isActive);
+            otherBtn.classList.toggle('border', !isActive);
+            otherBtn.classList.toggle('border-gold/30', !isActive);
+          });
+
+          projectCards.forEach((card) => {
+            const categories = (card.getAttribute('data-categories') || '').split(' ');
+            const shouldShow = selectedFilter === 'todos' || categories.includes(selectedFilter);
+            card.classList.toggle('hidden', !shouldShow);
+          });
+        });
+      });
+
+      // Copiar e-mail com feedback visual (compatível com iframes)
+      const copyEmailBtn = document.getElementById('copy-email-btn');
+      const copyEmailLabel = document.getElementById('copy-email-label');
+
+      if (copyEmailBtn && copyEmailLabel) {
+        copyEmailBtn.addEventListener('click', () => {
+          const email = 'luiza.szramalho@gmail.com';
+          const tempInput = document.createElement('textarea');
+          tempInput.value = email;
+          tempInput.style.position = 'fixed';
+          tempInput.style.opacity = '0';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+
+          try {
+            document.execCommand('copy');
+            copyEmailLabel.textContent = 'E-mail copiado! ✓';
+            copyEmailBtn.classList.add('bg-plum', 'text-cream');
+            copyEmailBtn.classList.remove('bg-champagne/90', 'text-plum');
+
+            setTimeout(() => {
+              copyEmailLabel.textContent = 'Copiar e-mail';
+              copyEmailBtn.classList.remove('bg-plum', 'text-cream');
+              copyEmailBtn.classList.add('bg-champagne/90', 'text-plum');
+            }, 2500);
+          } catch (copyErr) {
+            console.error('Não foi possível copiar o e-mail:', copyErr);
+          } finally {
+            document.body.removeChild(tempInput);
+          }
+        });
+      }
+    } catch (error) {
+      console.error('Erro ao inicializar interações do portfólio:', error);
+    }
+  </script>
+</body>
+</html>
